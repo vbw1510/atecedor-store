@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Painel da loja | Atecedor</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#5e3554">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+
+<!-- ============ ATIVAR APARELHO (primeira vez) ============ -->
+<section class="auth" id="telaAtivar" hidden>
+  <div class="auth__box">
+    <p class="brand"><span>Atecedor</span><small>painel da loja</small></p>
+    <h1>Ativar este aparelho</h1>
+    <p class="muted">Faça isso uma vez em cada celular ou computador que for usar o painel. A chave de acesso fica guardada neste aparelho, protegida pela senha que você criar agora.</p>
+    <form id="formAtivar" autocomplete="off" novalidate>
+      <label class="field">
+        <span>Chave de acesso do GitHub</span>
+        <input id="atToken" type="password" required spellcheck="false" autocapitalize="off" placeholder="github_pat_…">
+        <small>Quem configura o site gera essa chave e cola aqui. Veja o LEIA-ME.</small>
+      </label>
+      <details class="adv">
+        <summary>Repositório (avançado)</summary>
+        <div class="grid3">
+          <label class="field"><span>Conta</span><input id="atOwner" value="vbw1510" spellcheck="false" autocapitalize="off"></label>
+          <label class="field"><span>Repositório</span><input id="atRepo" value="atecedor-store" spellcheck="false" autocapitalize="off"></label>
+          <label class="field"><span>Ramo</span><input id="atBranch" value="main" spellcheck="false" autocapitalize="off"></label>
+        </div>
+      </details>
+      <label class="field">
+        <span>Crie uma senha</span>
+        <input id="atSenha" type="password" required minlength="8" autocomplete="new-password">
+        <small>Mínimo de 8 caracteres. Use letras e números.</small>
+      </label>
+      <label class="field">
+        <span>Repita a senha</span>
+        <input id="atSenha2" type="password" required autocomplete="new-password">
+      </label>
+      <p class="form-error" id="atErro" role="alert"></p>
+      <button class="btn btn--primary btn--block" type="submit">Ativar e entrar</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ ENTRAR ============ -->
+<section class="auth" id="telaEntrar" hidden>
+  <div class="auth__box">
+    <p class="brand"><span>Atecedor</span><small>painel da loja</small></p>
+    <h1>Entrar</h1>
+    <form id="formEntrar" novalidate>
+      <label class="field">
+        <span>Senha</span>
+        <input id="enSenha" type="password" required autocomplete="current-password" autofocus>
+      </label>
+      <p class="form-error" id="enErro" role="alert"></p>
+      <button class="btn btn--primary btn--block" type="submit">Entrar</button>
+    </form>
+    <details class="adv">
+      <summary>Esqueci a senha</summary>
+      <p class="muted">Por segurança, a senha não pode ser recuperada. Peça para quem configurou o site ativar este aparelho de novo. Você cria uma senha nova na hora, e nenhuma peça é perdida.</p>
+      <button class="btn btn--line btn--block" id="btnResetar" type="button">Desconectar este aparelho</button>
+    </details>
+    <a class="back" href="index.html">Voltar para o site</a>
+  </div>
+</section>
+
+<!-- ============ PAINEL ============ -->
+<div id="telaPainel" hidden>
+  <header class="top">
+    <div class="top__inner">
+      <p class="brand brand--sm"><span>Atecedor</span><small>painel</small></p>
+      <nav class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-tab="pecas">Peças</button>
+        <button role="tab" aria-selected="false" data-tab="loja">Loja</button>
+      </nav>
+      <div class="top__actions">
+        <a class="btn btn--line btn--sm" href="index.html" target="_blank" rel="noopener">Ver site</a>
+        <button class="icon-btn" id="btnMenu" aria-label="Mais opções" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>
+        </button>
+        <div class="menu" id="menu" hidden>
+          <button data-acao="senha">Trocar senha</button>
+          <button data-acao="recarregar">Recarregar dados</button>
+          <button data-acao="bloquear">Bloquear painel</button>
+          <button data-acao="desconectar" class="danger">Desconectar este aparelho</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Aba Peças -->
+  <main class="wrap" id="abaPecas" role="tabpanel">
+    <div class="head">
+      <div>
+        <h1>Peças</h1>
+        <p class="muted" id="resumo"></p>
+      </div>
+      <button class="btn btn--primary" id="btnNova">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        Nova peça
+      </button>
+    </div>
+    <div class="bar">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="busca" type="search" placeholder="Buscar por nome, cor ou código">
+      </label>
+      <div class="seg" role="group" aria-label="Filtrar">
+        <button data-f="todas" aria-pressed="true">Todas</button>
+        <button data-f="disponiveis" aria-pressed="false">Disponíveis</button>
+        <button data-f="vendidas" aria-pressed="false">Vendidas</button>
+      </div>
+    </div>
+    <ul class="list" id="lista"></ul>
+  </main>
+
+  <!-- Aba Loja -->
+  <main class="wrap" id="abaLoja" role="tabpanel" hidden>
+    <div class="head"><div><h1>Dados da loja</h1><p class="muted">Aparecem nos dois designs do site.</p></div></div>
+    <form class="card-form" id="formLoja" novalidate>
+      <label class="field">
+        <span>WhatsApp dos pedidos</span>
+        <input id="ljWhats" inputmode="tel" placeholder="(13) 99999-9999" required>
+        <small>Com DDD. É para este número que vão todos os pedidos do site.</small>
+      </label>
+      <div class="grid2">
+        <label class="field"><span>Link do Instagram</span><input id="ljInsta" type="url" placeholder="https://www.instagram.com/atecedor.store/"></label>
+        <label class="field"><span>Usuário do Instagram</span><input id="ljInstaUser" placeholder="@atecedor.store"></label>
+      </div>
+      <label class="field"><span>Cidade</span><input id="ljCidade" placeholder="Itanhaém – SP"></label>
+      <label class="field">
+        <span>Avisos do topo do site</span>
+        <textarea id="ljAvisos" rows="5"></textarea>
+        <small>Um aviso por linha. Eles vão trocando no topo da página.</small>
+      </label>
+      <p class="form-error" id="ljErro" role="alert"></p>
+      <button class="btn btn--primary" type="submit">Salvar dados da loja</button>
+    </form>
+  </main>
+</div>
+
+<!-- ============ EDITOR DE PEÇA ============ -->
+<div class="sheet" id="editor" hidden>
+  <form class="sheet__box" id="formPeca" novalidate role="dialog" aria-modal="true" aria-labelledby="edTitulo">
+    <div class="sheet__head">
+      <h2 id="edTitulo">Nova peça</h2>
+      <button type="button" class="icon-btn" data-fechar aria-label="Fechar">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="sheet__body">
+      <div class="field">
+        <span>Fotos <small class="inline">a primeira é a capa</small></span>
+        <div class="fotos" id="edFotos"></div>
+        <label class="add-foto">
+          <input id="edArquivo" type="file" accept="image/*" multiple hidden>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>
+          Adicionar fotos
+        </label>
+      </div>
+      <label class="field"><span>Nome da peça *</span><input id="edNome" required maxlength="80" placeholder="Ex.: Blusa de tricô gola alta"></label>
+      <div class="grid2">
+        <label class="field"><span>Cor</span><input id="edCor" maxlength="40" placeholder="Ex.: Caramelo"></label>
+        <label class="field"><span>Categoria *</span><input id="edCat" list="listaCats" required maxlength="40" placeholder="Ex.: Tricôs"><datalist id="listaCats"></datalist></label>
+      </div>
+      <div class="grid2">
+        <label class="field"><span>Tamanho *</span><select id="edTam" required></select></label>
+        <label class="field"><span>Estado</span>
+          <select id="edEstado">
+            <option>Seminovo</option>
+            <option>Novo com etiqueta</option>
+            <option>Novo sem etiqueta</option>
+            <option>Usado em ótimo estado</option>
+          </select>
+        </label>
+      </div>
+      <div class="grid2">
+        <label class="field"><span>Preço (R$)</span><input id="edPreco" inputmode="decimal" placeholder="Ex.: 79,90"><small>Vazio mostra “Consulte o valor”.</small></label>
+        <label class="field"><span>Preço antigo (R$)</span><input id="edPrecoDe" inputmode="decimal" placeholder="Opcional"><small>Aparece riscado, com o desconto.</small></label>
+      </div>
+      <label class="field"><span>Descrição</span><textarea id="edDesc" rows="3" maxlength="400" placeholder="Tecido, caimento, com o que combina…"></textarea></label>
+      <div class="toggles">
+        <label class="toggle"><input type="checkbox" id="edNovo"><span></span>Selo “Chegou agora”</label>
+        <label class="toggle"><input type="checkbox" id="edVendido"><span></span>Vendida</label>
+      </div>
+      <p class="form-error" id="edErro" role="alert"></p>
+    </div>
+    <div class="sheet__foot">
+      <button type="button" class="btn btn--line" data-fechar>Cancelar</button>
+      <button type="submit" class="btn btn--primary">Salvar e publicar</button>
+    </div>
+  </form>
+</div>
+
+<!-- ============ TROCAR SENHA ============ -->
+<div class="sheet sheet--center" id="modalSenha" hidden>
+  <form class="sheet__box sheet__box--small" id="formSenha" novalidate role="dialog" aria-modal="true" aria-labelledby="snTitulo">
+    <div class="sheet__head">
+      <h2 id="snTitulo">Trocar senha</h2>
+      <button type="button" class="icon-btn" data-fechar aria-label="Fechar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="sheet__body">
+      <label class="field"><span>Senha atual</span><input id="snAtual" type="password" autocomplete="current-password" required></label>
+      <label class="field"><span>Nova senha</span><input id="snNova" type="password" autocomplete="new-password" minlength="8" required><small>Mínimo de 8 caracteres.</small></label>
+      <label class="field"><span>Repita a nova senha</span><input id="snNova2" type="password" autocomplete="new-password" required></label>
+      <p class="form-error" id="snErro" role="alert"></p>
+    </div>
+    <div class="sheet__foot">
+      <button type="button" class="btn btn--line" data-fechar>Cancelar</button>
+      <button type="submit" class="btn btn--primary">Trocar senha</button>
+    </div>
+  </form>
+</div>
+
+<!-- ============ CONFIRMAÇÃO ============ -->
+<div class="sheet sheet--center" id="modalConfirma" hidden>
+  <div class="sheet__box sheet__box--small" role="alertdialog" aria-modal="true" aria-labelledby="cfTitulo">
+    <div class="sheet__body">
+      <h2 id="cfTitulo"></h2>
+      <p class="muted" id="cfTexto"></p>
+    </div>
+    <div class="sheet__foot">
+      <button type="button" class="btn btn--line" id="cfNao">Cancelar</button>
+      <button type="button" class="btn btn--danger" id="cfSim">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<div class="busy" id="busy" hidden><div class="busy__box"><span class="spinner"></span><p id="busyTxt">Publicando…</p></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

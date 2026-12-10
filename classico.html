@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atecedor | Brechó de moda feminina do 38 ao 56</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Atecedor: brechó de moda feminina do 38 ao 56. Escolha sua peça e finalize o pedido direto pelo WhatsApp. Entregas em Itanhaém e envio para todo o Brasil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fbf4f3; --sand:#f3e3e5; --paper:#fffafa;
+    --ink:#3a2a2e; --muted:#7d6a6e; --line:#ecdade;
+    --terra:#b05a7a; --terra-dark:#8e4362; --olive:#6b4a3a; --rose:#e3a3b8;
+    --plum:#6e3f63; --plum-dark:#56304d; --brown:#7a5240;
+    --wa:var(--plum); --wa-dark:var(--plum-dark);
+    --radius:18px; --shadow:0 10px 30px rgba(60,40,25,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .serif{font-family:'Cormorant Garamond',Georgia,serif}
+
+  /* ---------- Topo ---------- */
+  .topbar{background:var(--plum);color:#f6e3ea;font-size:.82rem;letter-spacing:.04em;overflow:hidden;white-space:nowrap}
+  .topbar .track{display:inline-flex;gap:3rem;padding:.55rem 0;animation:marquee 28s linear infinite}
+  @keyframes marquee{to{transform:translateX(-50%)}}
+  header{position:sticky;top:0;z-index:50;background:rgba(247,241,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
+  .logo{display:flex;flex-direction:column;line-height:1}
+  .logo small{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.95rem;color:var(--terra)}
+  .logo strong{font-family:'Cormorant Garamond',serif;font-size:1.75rem;letter-spacing:.18em;font-weight:600}
+  .logo span{font-size:.62rem;letter-spacing:.32em;color:var(--muted);margin-top:3px}
+  nav ul{display:flex;gap:1.8rem;list-style:none;font-size:.92rem;font-weight:500}
+  nav a{position:relative;padding:.3rem 0}
+  nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:1.5px;width:0;background:var(--terra);transition:.25s}
+  nav a:hover::after{width:100%}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;border-radius:999px;padding:.8rem 1.4rem;font-weight:600;font-size:.95rem;transition:.2s}
+  .btn-wa{background:var(--plum);color:#fff;box-shadow:0 6px 16px rgba(110,63,99,.22)}
+  .btn-wa:hover{background:var(--plum-dark);transform:translateY(-1px)}
+  .btn-dark{background:var(--brown);color:#fff}
+  .btn-dark:hover{background:#5e3d2f}
+  .btn-ghost{border:1.5px solid var(--plum);color:var(--plum)}
+  .btn-ghost:hover{background:var(--plum);color:#fff}
+  .btn svg{width:18px;height:18px;flex:none}
+  .menu-btn{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line)}
+
+  /* ---------- Hero carrossel ---------- */
+  .hero{padding:2.2rem 0 3rem}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);font-weight:600}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2.6rem,5.5vw,4.6rem);line-height:1.02;margin:.9rem 0 1.1rem}
+  .hero h1 em{color:var(--terra);font-style:italic}
+  .hero p.lead{font-size:1.08rem;color:var(--muted);max-width:30rem}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+  .hero .facts{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+  .hero .facts div{font-size:.85rem;color:var(--muted)}
+  .hero .facts b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--ink);line-height:1.1}
+
+  .carousel{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow);background:var(--sand)}
+  .carousel .slides{display:flex;height:100%;transition:transform .7s cubic-bezier(.65,.05,.25,1)}
+  .carousel .slide{min-width:100%;height:100%;position:relative}
+  .carousel .slide img{width:100%;height:100%;object-fit:cover}
+  .carousel .slide .tag{position:absolute;left:1.1rem;bottom:1.1rem;background:rgba(255,250,245,.94);border-radius:14px;padding:.75rem 1rem;display:flex;align-items:center;gap:1rem;box-shadow:var(--shadow)}
+  .carousel .slide .tag b{font-family:'Cormorant Garamond',serif;font-size:1.15rem;display:block;line-height:1.1}
+  .carousel .slide .tag small{color:var(--muted);font-size:.8rem}
+  .carousel .slide .tag a{background:var(--plum);color:#fff;border-radius:999px;padding:.45rem .85rem;font-size:.8rem;font-weight:600;white-space:nowrap}
+  .c-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,250,245,.9);display:grid;place-items:center;box-shadow:var(--shadow);z-index:2;transition:.2s}
+  .c-arrow:hover{background:#fff}
+  .c-arrow.prev{left:.9rem}.c-arrow.next{right:.9rem}
+  .dots{position:absolute;top:1rem;left:0;right:0;display:flex;gap:6px;justify-content:center;z-index:2}
+  .dots button{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.6);transition:.3s}
+  .dots button.on{width:26px;background:#fff}
+  .badge-float{position:absolute;top:1rem;right:1rem;z-index:2;background:var(--terra);color:#fff;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:.45rem .8rem;border-radius:999px}
+
+  /* ---------- Faixa de benefícios ---------- */
+  .perks{background:var(--paper);border-block:1px solid var(--line)}
+  .perks .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .perk{display:flex;gap:.9rem;align-items:center;padding:1.4rem 1rem}
+  .perk + .perk{border-left:1px solid var(--line)}
+  .perk .ic{width:44px;height:44px;border-radius:50%;background:var(--sand);display:grid;place-items:center;flex:none;font-size:1.25rem}
+  .perk b{display:block;font-size:.95rem}
+  .perk small{color:var(--muted);font-size:.82rem}
+
+  /* ---------- Seções ---------- */
+  section{padding:5rem 0}
+  .sec-head{display:flex;align-items:end;justify-content:space-between;gap:2rem;margin-bottom:2.2rem;flex-wrap:wrap}
+  .sec-head h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:600;line-height:1.05}
+  .sec-head p{color:var(--muted);max-width:28rem}
+
+  .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+  .filters button{padding:.55rem 1.1rem;border-radius:999px;border:1.5px solid var(--line);font-size:.9rem;font-weight:500;background:var(--paper);transition:.2s}
+  .filters button:hover{border-color:var(--ink)}
+  .filters button.on{background:var(--plum);border-color:var(--plum);color:#fff}
+  .size-filter{display:flex;align-items:center;gap:.5rem;margin-left:auto;font-size:.9rem;color:var(--muted)}
+  .size-filter select{font:inherit;padding:.5rem .9rem;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem 1.3rem}
+  .card{display:flex;flex-direction:column;animation:fadeUp .5s both}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}}
+  .card .ph{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:3/4;background:var(--sand);cursor:pointer}
+  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .card:hover .ph img{transform:scale(1.05)}
+  .card .lbl{position:absolute;top:.75rem;left:.75rem;display:flex;gap:.35rem;flex-wrap:wrap}
+  .pill{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.32rem .6rem;border-radius:999px;background:rgba(255,250,245,.95)}
+  .pill.sale{background:var(--terra);color:#fff}
+  .pill.sold{background:var(--brown);color:#fff}
+  .card .quick{position:absolute;inset:auto .75rem .75rem .75rem;opacity:0;transform:translateY(8px);transition:.25s}
+  .card:hover .quick{opacity:1;transform:none}
+  .card .quick span{display:block;text-align:center;background:rgba(255,250,245,.95);border-radius:999px;padding:.6rem;font-size:.85rem;font-weight:600}
+  .card .info{padding:.9rem .2rem 0;display:flex;flex-direction:column;gap:.25rem;flex:1}
+  .card .info small{color:var(--muted);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+  .card h3{font-size:1rem;font-weight:600;line-height:1.3}
+  .price{display:flex;align-items:baseline;gap:.5rem;margin-top:.15rem}
+  .price b{font-size:1.1rem}
+  .price s{color:var(--muted);font-size:.88rem}
+  .card .btn{margin-top:.8rem;padding:.7rem 1rem;font-size:.9rem}
+  .card.is-sold .ph img{filter:grayscale(.8) opacity(.6)}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:3rem 0}
+
+  /* ---------- Como comprar ---------- */
+  .how{background:linear-gradient(135deg,#5a3350,#6e3f63 55%,#7a5240);color:var(--sand)}
+  .how .sec-head p{color:#e6cfd9}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+  .step{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);border-radius:var(--radius);padding:1.6rem 1.4rem;position:relative}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:'Cormorant Garamond',serif;font-size:2.6rem;color:var(--rose);line-height:1}
+  .step h3{font-size:1.05rem;margin:.6rem 0 .35rem;color:#fff}
+  .step p{font-size:.9rem;color:#e6cfd9}
+
+  /* ---------- Sobre ---------- */
+  .about .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center}
+  .about .pics{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .about .pics img{border-radius:var(--radius);aspect-ratio:3/4;object-fit:cover;width:100%}
+  .about .pics img:nth-child(2){margin-top:3rem}
+  .about h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.2rem);line-height:1.05;font-weight:600;margin:.8rem 0 1.2rem}
+  .about h2 em{color:var(--terra)}
+  .about p{color:var(--muted);margin-bottom:1rem}
+  .about ul{list-style:none;display:grid;gap:.6rem;margin:1.4rem 0 2rem}
+  .about li{display:flex;gap:.7rem;align-items:center}
+  .about li::before{content:"🦋";font-size:1rem}
+  .card h3{color:var(--ink)}
+  .price b{color:var(--brown)}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:var(--paper);border-top:1px solid var(--line)}
+  .faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem}
+  details{border-bottom:1px solid var(--line);padding:1.2rem 0}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:1.02rem}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.5rem;color:var(--terra);transition:.2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted);margin-top:.6rem;font-size:.95rem}
+
+  /* ---------- Instagram ---------- */
+  .insta .strip{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}
+  .insta .strip a{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:1}
+  .insta .strip img{width:100%;height:100%;object-fit:cover;transition:.4s}
+  .insta .strip a:hover img{transform:scale(1.07);filter:brightness(.8)}
+
+  /* ---------- Rodapé ---------- */
+  footer{background:#3a2a2e;color:#d9c3ca;padding:3.5rem 0 2rem;font-size:.9rem}
+  footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2.5rem}
+  footer .logo strong{color:#fff}
+  footer h4{color:#fff;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.9rem}
+  footer li{list-style:none;margin-bottom:.45rem}
+  footer a:hover{color:#fff}
+  footer .bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+
+  .design-switch{display:flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.07);border-radius:999px;padding:.3rem .35rem .3rem 1rem}
+  .design-switch a{padding:.35rem .9rem;border-radius:999px}
+  .design-switch a[aria-current="page"]{background:var(--rose);color:var(--ink);font-weight:600}
+  .footer-admin{color:#a8949b}
+  footer .bottom{align-items:center}
+
+  /* ---------- Botão flutuante ---------- */
+  .wa-float{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--plum);display:grid;place-items:center;box-shadow:0 10px 25px rgba(110,63,99,.4);transition:.2s}
+  .wa-float:hover{transform:scale(1.07)}
+  .wa-float svg{width:32px;height:32px;fill:#fff}
+  .wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--rose);animation:ping 2s infinite}
+  @keyframes ping{to{transform:scale(1.5);opacity:0}}
+
+  /* ---------- Modal do produto ---------- */
+  .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(30,22,18,.6);backdrop-filter:blur(4px)}
+  .modal.open{display:flex;animation:fade .25s}
+  @keyframes fade{from{opacity:0}}
+  .modal .box{background:var(--paper);border-radius:24px;width:min(980px,100%);max-height:92vh;overflow:auto;display:grid;grid-template-columns:1.05fr 1fr;position:relative}
+  .modal .close{position:absolute;top:.8rem;right:.8rem;width:40px;height:40px;border-radius:50%;background:rgba(255,250,245,.95);z-index:5;font-size:1.3rem;box-shadow:var(--shadow)}
+  .gallery{position:relative;background:var(--sand);aspect-ratio:3/4}
+  .gallery .slides{display:flex;height:100%;transition:transform .45s}
+  .gallery .slides img{min-width:100%;height:100%;object-fit:cover}
+  .thumbs{display:flex;gap:.5rem;position:absolute;bottom:.8rem;left:.8rem}
+  .thumbs button{width:52px;height:64px;border-radius:10px;overflow:hidden;border:2px solid transparent;opacity:.75}
+  .thumbs button.on{border-color:#fff;opacity:1}
+  .thumbs img{width:100%;height:100%;object-fit:cover}
+  .detail{padding:2.4rem 2rem;display:flex;flex-direction:column;gap:1rem}
+  .detail small.cat{color:var(--terra);letter-spacing:.16em;text-transform:uppercase;font-size:.75rem;font-weight:700}
+  .detail h3{font-family:'Cormorant Garamond',serif;font-size:2.1rem;line-height:1.05;font-weight:600}
+  .detail .price b{font-size:1.6rem}
+  .detail .desc{color:var(--muted)}
+  .spec{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1.2rem;font-size:.92rem;background:var(--cream);border-radius:14px;padding:1rem 1.2rem}
+  .spec dt{color:var(--muted)}
+  .spec dd{font-weight:600}
+  .field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.4rem}
+  .field select,.field input{width:100%;font:inherit;padding:.75rem 1rem;border-radius:12px;border:1.5px solid var(--line);background:#fff}
+  .note{font-size:.82rem;color:var(--muted);display:flex;gap:.5rem;align-items:flex-start}
+
+  /* ---------- Responsivo ---------- */
+  @media (max-width:980px){
+    .hero .wrap,.about .wrap,.faq .wrap{grid-template-columns:1fr;gap:2.2rem}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .perks .wrap{grid-template-columns:repeat(2,1fr)}
+    .perk:nth-child(3){border-left:0}
+    .perk:nth-child(n+3){border-top:1px solid var(--line)}
+    .insta .strip{grid-template-columns:repeat(3,1fr)}
+    .about .pics{order:2}
+  }
+  @media (max-width:760px){
+    nav{position:fixed;inset:72px 0 auto 0;background:var(--cream);border-bottom:1px solid var(--line);transform:translateY(-10px);opacity:0;visibility:hidden;transition:.25s;box-shadow:var(--shadow)}
+    nav.open{transform:none;opacity:1;visibility:visible}
+    .perks .wrap{grid-template-columns:1fr 1fr}
+    .perk{flex-direction:column;align-items:flex-start;gap:.5rem;padding:1.1rem .8rem}
+    .perk b{font-size:.88rem}
+    .hero .facts{gap:1.4rem}
+    .hero .facts b{font-size:1.4rem}
+    nav ul{flex-direction:column;gap:0;padding:.5rem 4vw 1.2rem}
+    nav li a{display:block;padding:.85rem 0;border-bottom:1px solid var(--line)}
+    .menu-btn{display:grid;place-items:center}
+    header .btn-wa .txt{display:none}
+    header .btn-wa{padding:.7rem}
+    .grid{grid-template-columns:repeat(2,1fr);gap:1.2rem .8rem}
+    .card .quick{display:none}
+    .card .btn{font-size:.82rem;padding:.65rem .6rem}
+    .card .btn svg{display:none}
+    .modal{padding:0;align-items:flex-end}
+    .modal .box{grid-template-columns:1fr;border-radius:24px 24px 0 0;max-height:94vh}
+    .gallery{aspect-ratio:4/5}
+    .detail{padding:1.6rem 1.3rem 2rem}
+    .size-filter{margin-left:0;width:100%}
+    footer .cols{grid-template-columns:1fr}
+    section{padding:3.6rem 0}
+    .hero{padding-top:1.4rem}
+    .hero .copy{order:2}
+  }
+</style>
+</head>
+<body>
+
+<!-- Faixa de avisos -->
+<div class="topbar" aria-hidden="true">
+  <div class="track" id="marquee"></div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#inicio" class="logo" aria-label="Atecedor — início">
+      <small>Loja</small>
+      <strong>ATECEDOR</strong>
+      <span>MODA FEMININA</span>
+    </a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#vitrine">Vitrine</a></li>
+        <li><a href="#como-comprar">Como comprar</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#duvidas">Entregas & trocas</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;gap:.5rem;align-items:center">
+      <a class="btn btn-wa" data-wa="geral" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-bag"/></svg><span class="txt">Faça seu pedido</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <span class="eyebrow">❄ Liquidação de inverno</span>
+        <h1 class="serif">Vestindo <em>corpos reais</em> 🦋</h1>
+        <p class="lead">Peças selecionadas com carinho, do 38 ao 56. Escolha a sua, clique em <b>“Pedir agora”</b> e finalize direto com a gente pelo WhatsApp — simples assim.</p>
+        <div class="ctas">
+          <a href="#vitrine" class="btn btn-dark">Ver a vitrine</a>
+          <a class="btn btn-ghost" data-wa="geral" href="#" target="_blank" rel="noopener">Agendar atendimento</a>
+        </div>
+        <div class="facts">
+          <div><b>38 ao 56</b>do P ao G3</div>
+          <div><b>15,7 mil</b>clientes no Insta</div>
+          <div><b>Brasil todo</b>via PAC ou Sedex</div>
+        </div>
+      </div>
+
+      <div class="carousel" id="hero">
+        <span class="badge-float">Peças limitadas</span>
+        <div class="dots" id="heroDots"></div>
+        <div class="slides" id="heroSlides"></div>
+        <button class="c-arrow prev" aria-label="Anterior">‹</button>
+        <button class="c-arrow next" aria-label="Próxima">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <div class="perks">
+    <div class="wrap">
+      <div class="perk"><span class="ic">📏</span><div><b>Do 38 ao 56</b><small>Moda feminina do P ao G3</small></div></div>
+      <div class="perk"><span class="ic">💬</span><div><b>Compra pelo WhatsApp</b><small>Atendimento humano e rápido</small></div></div>
+      <div class="perk"><span class="ic">📦</span><div><b>Entrega em Itanhaém</b><small>Consulte a taxa</small></div></div>
+      <div class="perk"><span class="ic">🚚</span><div><b>Enviamos p/ todo Brasil</b><small>PAC ou Sedex</small></div></div>
+    </div>
+  </div>
+
+  <!-- VITRINE -->
+  <section id="vitrine">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Vitrine</span>
+          <h2>Novidades & peças da liquidação</h2>
+        </div>
+        <p>Cada peça é escolhida a dedo e o estoque é limitado. Gostou? Garanta antes que outra linda leve! 💕</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <!-- botões de categoria gerados via JS -->
+        <label class="size-filter">Tamanho
+          <select id="sizeSel"><option value="">Todos</option></select>
+        </label>
+      </div>
+
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- COMO COMPRAR -->
+  <section class="how" id="como-comprar">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow" style="color:var(--rose)">Como comprar</span>
+          <h2 style="color:#fff">Do clique à sua casa em 4 passos</h2>
+        </div>
+        <p>Sem cadastro e sem complicação: você conversa direto com a gente.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Escolha a peça</h3><p>Navegue pela vitrine, veja as fotos e os detalhes de cada peça.</p></div>
+        <div class="step"><h3>Clique em “Pedir agora”</h3><p>O WhatsApp abre com a mensagem pronta, já com o nome e o código da peça.</p></div>
+        <div class="step"><h3>Combine com a gente</h3><p>Confirmamos a disponibilidade, a forma de pagamento e a entrega.</p></div>
+        <div class="step"><h3>Receba e arrase</h3><p>Entregamos em Itanhaém ou enviamos para todo o Brasil.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="about" id="sobre">
+    <div class="wrap">
+      <div class="pics">
+        <img src="img/site/sobre-1.jpg" alt="Blazer verde oliva da Atecedor" loading="lazy">
+        <img src="img/site/sobre-2.jpg" alt="Suéter pink da Atecedor" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">Sobre a Atecedor</span>
+        <h2>Toda mulher merece se vestir bem e <em>se sentir maravilhosa</em></h2>
+        <p>A Atecedor é um brechó de moda feminina que nasceu para vestir corpos reais. Trabalhamos do 38 ao 56 com peças selecionadas, cheias de estilo e com preços que cabem no seu bolso.</p>
+        <p>Atendemos on-line e também com horário marcado — é só chamar a gente no WhatsApp e combinar o melhor momento para você.</p>
+        <ul>
+          <li>Peças selecionadas uma a uma</li>
+          <li>Numeração do 38 ao 56 (P ao G3)</li>
+          <li>Atendimento on-line ou com horário marcado</li>
+          <li>Entrega em Itanhaém e envio para todo o Brasil</li>
+        </ul>
+        <a class="btn btn-wa" data-wa="agendar" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-cal"/></svg>Agendar meu horário
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DÚVIDAS -->
+  <section class="faq" id="duvidas">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2 class="serif" style="font-size:clamp(2rem,4vw,3rem);line-height:1.05;margin:.8rem 0 1rem;font-weight:600">Entregas, pagamentos & trocas</h2>
+        <p style="color:var(--muted);margin-bottom:1.5rem">Não encontrou o que procurava? Chama a gente que respondemos rapidinho.</p>
+        <a class="btn btn-wa" data-wa="duvida" href="#" target="_blank" rel="noopener">
+          Tirar dúvida
+        </a>
+      </div>
+      <div>
+        <details open><summary>Como faço meu pedido?</summary><p>Escolha a peça na vitrine e clique em “Pedir agora”. O WhatsApp abre com a mensagem pronta e a gente finaliza a compra com você por lá.</p></details>
+        <details><summary>Vocês entregam na minha cidade?</summary><p>Entregamos em Itanhaém (consulte a taxa) e enviamos para todo o Brasil via PAC ou Sedex.</p></details>
+        <details><summary>Quais são as formas de pagamento?</summary><p>Consulte as formas de pagamento disponíveis direto no nosso WhatsApp no momento do pedido.</p></details>
+        <details><summary>Quais tamanhos vocês trabalham?</summary><p>Trabalhamos com moda feminina do 38 ao 56 (do P ao G3). Cada peça mostra o tamanho disponível — na dúvida, pedimos as medidas para você.</p></details>
+        <details><summary>Posso provar antes de comprar?</summary><p>Sim! Além do atendimento on-line, atendemos com horário marcado. É só agendar pelo WhatsApp.</p></details>
+        <details><summary>Como funciona a troca?</summary><p>Fale com a gente pelo WhatsApp que explicamos a política de trocas e resolvemos tudo com você.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="insta">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">@atecedor.store</span>
+          <h2>Acompanhe as novidades no Insta</h2>
+        </div>
+        <a class="btn btn-ghost" id="instaBtn" href="#" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+      <div class="strip" id="instaStrip"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="logo"><small>Loja</small><strong>ATECEDOR</strong><span>MODA FEMININA</span></div>
+        <p style="margin-top:1rem;max-width:22rem">Vestindo corpos reais 🦋 Brechó de moda feminina do 38 ao 56, com atendimento on-line ou com horário marcado.</p>
+      </div>
+      <div>
+        <h4>Navegue</h4>
+        <ul>
+          <li><a href="#vitrine">Vitrine</a></li>
+          <li><a href="#como-comprar">Como comprar</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#duvidas">Entregas & trocas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <ul>
+          <li><a data-wa="geral" href="#" target="_blank" rel="noopener">WhatsApp: <span id="waLabel"></span></a></li>
+          <li><a class="instaLink" href="#" target="_blank" rel="noopener">Instagram: @atecedor.store</a></li>
+          <li>On-line ou com horário marcado</li>
+          <li>Itanhaém – SP · Envio p/ todo Brasil</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year"></span> Atecedor — Moda Feminina. Todos os direitos reservados.</span>
+      <div class="design-switch" role="group" aria-label="Escolher design do site">
+        <span>Design do site:</span>
+        <a href="index.html">Editorial</a>
+        <a href="classico.html" aria-current="page">Clássico</a>
+      </div>
+      <a class="footer-admin" href="admin.html" rel="nofollow">Área da loja</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Botão flutuante -->
+<a class="wa-float" data-wa="geral" href="#" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>
+</a>
+
+<!-- Modal da peça -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="box">
+    <button class="close" id="mClose" aria-label="Fechar">×</button>
+    <div class="gallery">
+      <div class="slides" id="mSlides"></div>
+      <button class="c-arrow prev" id="mPrev" aria-label="Foto anterior">‹</button>
+      <button class="c-arrow next" id="mNext" aria-label="Próxima foto">›</button>
+      <div class="thumbs" id="mThumbs"></div>
+    </div>
+    <div class="detail">
+      <small class="cat" id="mCat"></small>
+      <h3 id="mTitle"></h3>
+      <div class="price" id="mPrice"></div>
+      <p class="desc" id="mDesc"></p>
+      <dl class="spec" id="mSpec"></dl>
+      <div class="field">
+        <label for="mName">Seu nome (opcional)</label>
+        <input id="mName" placeholder="Como podemos te chamar?">
+      </div>
+      <a class="btn btn-wa" id="mBuy" href="#" target="_blank" rel="noopener" style="padding:1rem">
+        <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-bag"/></svg>Faça seu pedido
+      </a>
+      <p class="note">💡 Peças de brechó são, em geral, únicas. Confirmamos a disponibilidade assim que você chamar.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Ícone do WhatsApp -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3a1 1 0 0 1 1 1.1l-1.2 12A2 2 0 0 1 17.8 22H6.2a2 2 0 0 1-2-1.9L3 8.1A1 1 0 0 1 4 7h3zm2 0h6V6a3 3 0 0 0-6 0v1zm-1 4a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path d="M8 2a1 1 0 0 1 1 1v1h6V3a1 1 0 1 1 2 0v1h2a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2V3a1 1 0 0 1 1-1zm11 8H5v9h14v-9z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.33 11.33 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2 .52 3.96 1.52 5.69L.55 23.6l6.04-1.58a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.19-5.9-3.33-8.05z"/></symbol>
+</svg>
+
+<script src="assets/js/catalogo.js"></script>
+<script>
+/* =========================================================
+   ATECEDOR — Design Clássico
+   Os dados vêm de dados/catalogo.json (editado pelo painel admin.html)
+   ========================================================= */
+(async () => {
+let LOJA, PECAS;
+try {
+  ({ loja: LOJA, pecas: PECAS } = await carregarCatalogo());
+} catch (e) {
+  console.error(e);
+  document.getElementById("grid").innerHTML = '<p class="empty">Não foi possível carregar as peças agora. Atualize a página em instantes.</p>';
+  return;
+}
+const $ = s => document.querySelector(s);
+const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const waLink = msg => `https://wa.me/${LOJA.whatsapp}?text=${encodeURIComponent(msg)}`;
+const ORDEM_TAM = ["P","M","G","GG","G1","G2","G3"];
+
+const MSG = {
+  geral:   "Oi, Atecedor! 💕 Vim pelo site e queria saber mais sobre as peças.",
+  agendar: "Oi, Atecedor! 🦋 Vim pelo site e gostaria de agendar um horário de atendimento.",
+  duvida:  "Oi, Atecedor! Vim pelo site e tenho uma dúvida sobre entrega/pagamento/troca."
+};
+function msgPeca(p, nome){
+  return `Oi, Atecedor! 💕 ${nome ? "Aqui é a " + nome + ". " : ""}Vi no site e quero essa peça:\n\n` +
+         `🛍 *${p.nome}*\n🔖 Código: ${p.cod}\n📏 Tamanho: ${p.tam}\n` +
+         (p.preco != null ? `💰 Valor: ${brl(p.preco)}\n` : "") +
+         `\nAinda está disponível?`;
+}
+
+/* Links gerais de WhatsApp / Instagram */
+document.querySelectorAll("[data-wa]").forEach(a => a.href = waLink(MSG[a.dataset.wa] || MSG.geral));
+document.querySelectorAll("#instaBtn,.instaLink").forEach(a => a.href = LOJA.instagram);
+$("#waLabel").textContent = LOJA.whatsapp.replace(/^55(\d{2})(\d{5})(\d{4})$/,"($1) $2-$3");
+$("#year").textContent = new Date().getFullYear();
+
+/* Faixa de avisos (duplicada para o loop) */
+$("#marquee").innerHTML = [...LOJA.avisos, ...LOJA.avisos].map(t => `<span>${t}</span>`).join("");
+
+/* Menu mobile */
+$("#menuBtn").onclick = () => $("#nav").classList.toggle("open");
+document.querySelectorAll("#nav a").forEach(a => a.onclick = () => $("#nav").classList.remove("open"));
+
+/* ---------- Carrossel do topo ---------- */
+(function hero(){
+  const destaque = PECAS.filter(p => !p.vendido).slice(0, 6);
+  if (!destaque.length) { $("#hero").style.display = "none"; return; }
+  const wrap = $("#heroSlides"), dots = $("#heroDots");
+  wrap.innerHTML = destaque.map(p => `
+    <div class="slide">
+      <img src="${p.fotos[0]}" alt="${p.nome}">
+      <div class="tag">
+        <div><b>${p.nome}</b><small>Tam. ${p.tam}${p.preco!=null?" · "+brl(p.preco):""}</small></div>
+        <a href="${waLink(msgPeca(p))}" target="_blank" rel="noopener">Pedir agora</a>
+      </div>
+    </div>`).join("");
+  dots.innerHTML = destaque.map((_,i)=>`<button aria-label="Ir para foto ${i+1}"></button>`).join("");
+  let i = 0, timer;
+  const go = n => {
+    i = (n + destaque.length) % destaque.length;
+    wrap.style.transform = `translateX(-${i*100}%)`;
+    [...dots.children].forEach((d,k)=>d.classList.toggle("on",k===i));
+  };
+  const auto = () => { clearInterval(timer); timer = setInterval(()=>go(i+1), 4500); };
+  $("#hero .prev").onclick = () => { go(i-1); auto(); };
+  $("#hero .next").onclick = () => { go(i+1); auto(); };
+  [...dots.children].forEach((d,k)=> d.onclick = () => { go(k); auto(); });
+  swipe($("#hero"), () => { go(i+1); auto(); }, () => { go(i-1); auto(); });
+  go(0); auto();
+})();
+
+/* ---------- Vitrine ---------- */
+let filtroCat = "Todas", filtroTam = "";
+function montarFiltros(){
+  const cats = ["Todas", ...new Set(PECAS.map(p => p.cat))];
+  const box = $("#filters");
+  cats.forEach(c => {
+    const b = document.createElement("button");
+    b.textContent = c; if (c === filtroCat) b.classList.add("on");
+    b.onclick = () => { filtroCat = c; box.querySelectorAll("button").forEach(x=>x.classList.toggle("on", x===b)); render(); };
+    box.insertBefore(b, box.querySelector(".size-filter"));
+  });
+  const tams = [...new Set(PECAS.map(p => p.tam))].sort((a,b)=>ORDEM_TAM.indexOf(a)-ORDEM_TAM.indexOf(b));
+  $("#sizeSel").innerHTML += tams.map(t=>`<option>${t}</option>`).join("");
+  $("#sizeSel").onchange = e => { filtroTam = e.target.value; render(); };
+}
+function render(){
+  const lista = PECAS.filter(p => (filtroCat==="Todas"||p.cat===filtroCat) && (!filtroTam||p.tam===filtroTam));
+  $("#grid").innerHTML = lista.length ? lista.map((p,k) => {
+    const off = p.precoDe && p.preco ? Math.round((1 - p.preco/p.precoDe)*100) : 0;
+    return `
+    <article class="card ${p.vendido?"is-sold":""}" style="animation-delay:${k*40}ms">
+      <div class="ph" data-open="${p.cod}">
+        <img src="${p.fotos[0]}" alt="${p.nome}" loading="lazy">
+        <div class="lbl">
+          ${p.vendido ? `<span class="pill sold">Vendido</span>` : `<span class="pill">Peça única</span>`}
+          ${off && !p.vendido ? `<span class="pill sale">-${off}%</span>` : ""}
+        </div>
+        <div class="quick"><span>Ver detalhes</span></div>
+      </div>
+      <div class="info">
+        <small>${p.cat} · Tam. ${p.tam}</small>
+        <h3>${p.nome}</h3>
+        <div class="price">${p.preco!=null ? `<b>${brl(p.preco)}</b>${p.precoDe?`<s>${brl(p.precoDe)}</s>`:""}` : `<b>Consulte o valor</b>`}</div>
+        ${p.vendido
+          ? `<span class="btn btn-ghost" style="opacity:.5;pointer-events:none">Já foi vendida</span>`
+          : `<a class="btn btn-wa" href="${waLink(msgPeca(p))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-bag"/></svg>Pedir agora</a>`}
+      </div>
+    </article>`;
+  }).join("") : `<p class="empty">Nenhuma peça nesse filtro agora. Chama no WhatsApp que a gente te avisa quando chegar! 💕</p>`;
+  document.querySelectorAll("[data-open]").forEach(el => el.onclick = () => abrir(el.dataset.open));
+}
+
+/* ---------- Modal com carrossel de fotos ---------- */
+let atual = null, foto = 0;
+function abrir(cod){
+  atual = PECAS.find(p => p.cod === cod); foto = 0;
+  const p = atual;
+  $("#mCat").textContent = `${p.cat} · Cód. ${p.cod}`;
+  $("#mTitle").textContent = p.nome;
+  $("#mPrice").innerHTML = p.preco!=null ? `<b>${brl(p.preco)}</b>${p.precoDe?`<s>${brl(p.precoDe)}</s>`:""}` : `<b>Consulte o valor</b>`;
+  $("#mDesc").textContent = p.desc || "";
+  $("#mSpec").innerHTML = `<dt>Tamanho</dt><dd>${p.tam}</dd><dt>Estado</dt><dd>${p.estado||"—"}</dd><dt>Disponibilidade</dt><dd>${p.vendido?"Vendida":"Peça única"}</dd>`;
+  $("#mSlides").innerHTML = p.fotos.map(f=>`<img src="${f}" alt="${p.nome}">`).join("");
+  $("#mThumbs").innerHTML = p.fotos.length>1 ? p.fotos.map((f,i)=>`<button data-i="${i}"><img src="${f}" alt=""></button>`).join("") : "";
+  $("#mThumbs").querySelectorAll("button").forEach(b=>b.onclick=()=>irFoto(+b.dataset.i));
+  $("#mPrev").style.display = $("#mNext").style.display = p.fotos.length>1 ? "" : "none";
+  const buy = $("#mBuy");
+  buy.style.display = p.vendido ? "none" : "";
+  const atualizarLink = () => buy.href = waLink(msgPeca(p, $("#mName").value.trim()));
+  $("#mName").oninput = atualizarLink; atualizarLink();
+  irFoto(0);
+  $("#modal").classList.add("open"); document.body.style.overflow = "hidden";
+}
+function irFoto(n){
+  if(!atual) return;
+  foto = (n + atual.fotos.length) % atual.fotos.length;
+  $("#mSlides").style.transform = `translateX(-${foto*100}%)`;
+  $("#mThumbs").querySelectorAll("button").forEach((b,i)=>b.classList.toggle("on",i===foto));
+}
+function fechar(){ $("#modal").classList.remove("open"); document.body.style.overflow = ""; }
+$("#mPrev").onclick = () => irFoto(foto-1);
+$("#mNext").onclick = () => irFoto(foto+1);
+$("#mClose").onclick = fechar;
+$("#modal").onclick = e => { if (e.target.id === "modal") fechar(); };
+document.addEventListener("keydown", e => {
+  if (!$("#modal").classList.contains("open")) return;
+  if (e.key === "Escape") fechar();
+  if (e.key === "ArrowRight") irFoto(foto+1);
+  if (e.key === "ArrowLeft") irFoto(foto-1);
+});
+swipe(document.querySelector(".gallery"), () => irFoto(foto+1), () => irFoto(foto-1));
+
+/* ---------- Instagram (mosaico) ---------- */
+$("#instaStrip").innerHTML = PECAS.slice(0,6).map(p => `<a href="${LOJA.instagram}" target="_blank" rel="noopener" aria-label="Ver no Instagram"><img src="${p.fotos[0]}" alt="" loading="lazy"></a>`).join("");
+
+/* ---------- Swipe no celular ---------- */
+function swipe(el, left, right){
+  let x0 = null;
+  el.addEventListener("touchstart", e => x0 = e.touches[0].clientX, {passive:true});
+  el.addEventListener("touchend", e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) (dx < 0 ? left : right)();
+    x0 = null;
+  });
+}
+
+montarFiltros(); render();
+})();
+</script>
+</body>
+</html>

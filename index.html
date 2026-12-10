@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atecedor | Brechó de moda feminina do 38 ao 56</title>
+<meta name="description" content="Brechó de moda feminina do 38 ao 56. Peças selecionadas, atendimento on-line ou com horário marcado e pedido direto pelo WhatsApp. Entregas em Itanhaém e envio para todo o Brasil.">
+<meta name="theme-color" content="#5e3554">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<!-- Compartilhamento (WhatsApp, Facebook, Instagram) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atecedor | Vestindo corpos reais">
+<meta property="og:description" content="Brechó de moda feminina do 38 ao 56. Escolha sua peça e peça pelo WhatsApp.">
+<meta property="og:image" content="img/site/sobre-2.jpg">
+<meta property="og:locale" content="pt_BR">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Atecedor",
+  "description": "Brechó de moda feminina do 38 ao 56",
+  "areaServed": "Itanhaém – SP e todo o Brasil",
+  "sameAs": ["https://www.instagram.com/atecedor.store/"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#vitrine">Pular para a vitrine</a>
+
+<!-- Avisos -->
+<div class="notice" aria-live="polite"><p id="notice"></p></div>
+
+<!-- Cabeçalho -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <button class="icon-btn header__menu" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+
+    <a href="#topo" class="brand" aria-label="Atecedor, ir para o início">
+      <span class="brand__name">Atecedor</span>
+      <span class="brand__sub">moda feminina</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#vitrine">Vitrine</a>
+      <a href="#categorias">Categorias</a>
+      <a href="#como-comprar">Como comprar</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn selection-btn" id="openSelection" aria-label="Abrir minha seleção">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5s-7.5-4.6-7.5-10.3A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7.5 2.6c0 5.7-7.5 10.3-7.5 10.3z"/></svg>
+        <span class="count" id="selCount" hidden>0</span>
+      </button>
+      <a class="btn btn--primary btn--sm header__cta" data-wa="geral" href="#" target="_blank" rel="noopener">Faça seu pedido</a>
+    </div>
+  </div>
+</header>
+
+<main id="topo">
+
+  <!-- HERO: lookbook -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <p class="hero__kicker">Brechó feminino em Itanhaém</p>
+        <h1 id="heroTitle" class="display">Corpos reais,<br>peças únicas.</h1>
+        <p class="lead">Roupas selecionadas uma a uma, do 38 ao 56. Escolha a sua na vitrine e finalize o pedido com a gente pelo WhatsApp, com atendimento de verdade.</p>
+        <div class="hero__ctas">
+          <a href="#vitrine" class="btn btn--primary">Ver a vitrine</a>
+          <a href="#atendimento" class="btn btn--line">Agendar horário</a>
+        </div>
+        <ul class="hero__proof">
+          <li><strong>15,7 mil</strong> seguidoras no Instagram</li>
+          <li><strong>38 ao 56</strong> em todas as categorias</li>
+          <li><strong>Brasil todo</strong> por PAC ou Sedex</li>
+        </ul>
+      </div>
+
+      <div class="lookbook" id="lookbook" aria-roledescription="carrossel" aria-label="Peças em destaque">
+        <div class="lookbook__stage" id="lookStage"></div>
+        <div class="lookbook__bar">
+          <div class="lookbook__info" id="lookInfo"></div>
+          <div class="lookbook__nav">
+            <button class="round-btn" id="lookPrev" aria-label="Peça anterior">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <span class="lookbook__count" id="lookCount"></span>
+            <button class="round-btn" id="lookNext" aria-label="Próxima peça">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="lookbook__progress"><span id="lookProgress"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Faixa de tamanhos -->
+  <section class="sizes" aria-labelledby="sizesTitle">
+    <div class="container sizes__inner">
+      <div>
+        <h2 id="sizesTitle" class="h3">Encontre pelo seu tamanho</h2>
+        <p class="muted">Toque no seu tamanho para ver só as peças que servem em você.</p>
+      </div>
+      <div class="sizes__chips" id="sizeChips"></div>
+      <button class="link-btn" data-open-guide>Ver guia de tamanhos</button>
+    </div>
+  </section>
+
+  <!-- Categorias -->
+  <section class="section" id="categorias" aria-labelledby="catTitle">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="catTitle" class="h2">Compre por categoria</h2>
+      </div>
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <!-- Vitrine -->
+  <section class="section section--tint" id="vitrine" aria-labelledby="vitTitle">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 id="vitTitle" class="h2">Vitrine</h2>
+          <p class="muted">Cada peça é única. Quando sai, não volta, então não deixa para depois.</p>
+        </div>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Buscar peça, cor ou código" aria-label="Buscar peça">
+        </label>
+        <div class="filters" id="catFilters" aria-label="Filtrar por categoria"></div>
+        <div class="toolbar__right">
+          <label class="select">
+            <span class="sr">Tamanho</span>
+            <select id="sizeSel" aria-label="Filtrar por tamanho"><option value="">Todos os tamanhos</option></select>
+          </label>
+          <label class="select">
+            <span class="sr">Ordenar</span>
+            <select id="sortSel" aria-label="Ordenar peças">
+              <option value="destaque">Destaques</option>
+              <option value="novidades">Chegou agora</option>
+              <option value="menor">Menor preço</option>
+              <option value="maior">Maior preço</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <p class="result" id="result" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- Como comprar -->
+  <section class="section how" id="como-comprar" aria-labelledby="howTitle">
+    <div class="container how__grid">
+      <div>
+        <h2 id="howTitle" class="h2">Como comprar</h2>
+        <p class="lead lead--light">Sem cadastro, sem carrinho complicado. Você escolhe e a gente cuida do resto pelo WhatsApp.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Escolha a peça</h3><p>Veja as fotos, o tamanho e os detalhes na vitrine.</p></li>
+        <li><h3>Toque em “Pedir agora”</h3><p>O WhatsApp abre com a mensagem pronta, já com o nome e o código da peça.</p></li>
+        <li><h3>Confirme com a gente</h3><p>Conferimos a disponibilidade e combinamos pagamento e entrega.</p></li>
+        <li><h3>Receba em casa</h3><p>Entrega em Itanhaém ou envio para todo o Brasil por PAC ou Sedex.</p></li>
+      </ol>
+      <p class="how__tip">Gostou de mais de uma? Toque no coração de cada peça e peça todas de uma vez em <button class="link-btn link-btn--light" data-open-selection>Minha seleção</button>.</p>
+    </div>
+  </section>
+
+  <!-- Atendimento -->
+  <section class="section" id="atendimento" aria-labelledby="atTitle">
+    <div class="container about">
+      <figure class="about__media">
+        <img src="img/site/sobre-1.jpg" alt="Cliente vestindo blazer verde oliva" loading="lazy" width="480" height="640">
+        <img src="img/site/sobre-2.jpg" alt="Cliente vestindo suéter pink de tricô" loading="lazy" width="480" height="640">
+      </figure>
+      <div class="about__text">
+        <h2 id="atTitle" class="h2">Toda mulher merece se vestir bem e se sentir maravilhosa.</h2>
+        <p>A Atecedor nasceu para vestir corpos reais. Trabalhamos do 38 ao 56 com peças escolhidas a dedo, com estilo e preço justo.</p>
+        <p>Você pode comprar on-line ou marcar um horário para ser atendida com calma, provar e tirar todas as dúvidas.</p>
+        <dl class="facts">
+          <div><dt>Tamanhos</dt><dd>Do 38 ao 56 (P ao G3)</dd></div>
+          <div><dt>Atendimento</dt><dd>On-line ou com horário marcado</dd></div>
+          <div><dt>Entrega local</dt><dd>Itanhaém, consulte a taxa</dd></div>
+          <div><dt>Envio</dt><dd>Todo o Brasil, por PAC ou Sedex</dd></div>
+        </dl>
+        <a class="btn btn--primary" data-wa="agendar" href="#" target="_blank" rel="noopener">Agendar meu horário</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dúvidas -->
+  <section class="section section--tint" id="duvidas" aria-labelledby="faqTitle">
+    <div class="container faq">
+      <div>
+        <h2 id="faqTitle" class="h2">Dúvidas frequentes</h2>
+        <p class="muted">Não achou sua resposta? Fale com a gente, respondemos rapidinho.</p>
+        <a class="btn btn--line" data-wa="duvida" href="#" target="_blank" rel="noopener">Tirar uma dúvida</a>
+      </div>
+      <div class="faq__list">
+        <details open><summary>Como faço meu pedido?</summary><p>Escolha a peça e toque em “Pedir agora”. O WhatsApp abre com a mensagem pronta e a gente finaliza com você por lá. Se quiser várias, use o coração e envie tudo junto pela Minha seleção.</p></details>
+        <details><summary>As peças são únicas?</summary><p>Sim. Como somos um brechó, a maioria das peças tem uma unidade só. Por isso confirmamos a disponibilidade assim que você chama.</p></details>
+        <details><summary>Vocês entregam na minha cidade?</summary><p>Entregamos em Itanhaém (consulte a taxa) e enviamos para todo o Brasil por PAC ou Sedex.</p></details>
+        <details><summary>Quais são as formas de pagamento?</summary><p>Informamos todas as opções pelo WhatsApp na hora do pedido.</p></details>
+        <details><summary>Como sei se vai servir?</summary><p>Trabalhamos do 38 ao 56. Veja o <button class="link-btn" data-open-guide>guia de tamanhos</button> e, se ficar na dúvida, pedimos as medidas para você.</p></details>
+        <details><summary>Posso provar antes?</summary><p>Pode. Além do atendimento on-line, atendemos com horário marcado. É só agendar pelo WhatsApp.</p></details>
+        <details><summary>Como funciona a troca?</summary><p>Fale com a gente pelo WhatsApp que explicamos a política de trocas e resolvemos com você.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram -->
+  <section class="section insta" aria-labelledby="igTitle">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="igTitle" class="h2">No Instagram, as novidades chegam primeiro</h2>
+        <a class="btn btn--line" id="igBtn" href="#" target="_blank" rel="noopener">Seguir <span id="igUser"></span></a>
+      </div>
+      <div class="insta__grid" id="igGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <p class="brand brand--light"><span class="brand__name">Atecedor</span><span class="brand__sub">moda feminina</span></p>
+      <p class="footer__about">Brechó de moda feminina do 38 ao 56. Vestindo corpos reais, com atendimento on-line ou com horário marcado.</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <h3>Loja</h3>
+      <a href="#vitrine">Vitrine</a>
+      <a href="#categorias">Categorias</a>
+      <a href="#como-comprar">Como comprar</a>
+      <button class="link-btn link-btn--light" data-open-guide>Guia de tamanhos</button>
+    </nav>
+    <div>
+      <h3>Atendimento</h3>
+      <a data-wa="geral" href="#" target="_blank" rel="noopener">WhatsApp <span id="waLabel"></span></a>
+      <a class="igLink" href="#" target="_blank" rel="noopener">Instagram <span class="igUserTxt"></span></a>
+      <span id="cityLabel"></span>
+      <span>Envio para todo o Brasil</span>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year"></span> Atecedor. Todos os direitos reservados.</span>
+    <div class="design-switch" role="group" aria-label="Escolher design do site">
+      <span>Design do site:</span>
+      <a href="index.html" aria-current="page">Editorial</a>
+      <a href="classico.html">Clássico</a>
+    </div>
+    <a class="footer__admin" href="admin.html" rel="nofollow">Área da loja</a>
+  </div>
+</footer>
+
+<!-- Botão fixo -->
+<a class="float-wa" data-wa="geral" href="#" target="_blank" rel="noopener" aria-label="Falar com a Atecedor no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 21.5a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.33 11.33 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2 .52 3.96 1.52 5.69L.55 23.6l6.04-1.58a11.37 11.37 0 0 0 5.44 1.39c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.19-5.9-3.33-8.05z"/></svg>
+</a>
+
+<!-- Detalhe da peça -->
+<div class="overlay" id="pieceModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="icon-btn modal__close" data-close aria-label="Fechar">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__gallery">
+      <div class="modal__slides" id="mSlides"></div>
+      <button class="round-btn modal__prev" id="mPrev" aria-label="Foto anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="round-btn modal__next" id="mNext" aria-label="Próxima foto"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="modal__thumbs" id="mThumbs"></div>
+    </div>
+    <div class="modal__body">
+      <p class="modal__meta" id="mMeta"></p>
+      <h2 class="h2" id="mTitle"></h2>
+      <p class="price price--lg" id="mPrice"></p>
+      <p class="modal__desc" id="mDesc"></p>
+      <dl class="spec" id="mSpec"></dl>
+      <button class="link-btn" data-open-guide>Ver guia de tamanhos</button>
+      <label class="field">
+        <span>Seu nome (opcional)</span>
+        <input id="mName" autocomplete="given-name" placeholder="Como podemos te chamar?">
+      </label>
+      <div class="modal__actions">
+        <a class="btn btn--primary btn--block" id="mBuy" href="#" target="_blank" rel="noopener">Pedir agora</a>
+        <button class="btn btn--line btn--block" id="mSave">Adicionar à minha seleção</button>
+      </div>
+      <button class="link-btn" id="mShare">Copiar link desta peça</button>
+      <p class="note">Peças de brechó costumam ser únicas. Confirmamos a disponibilidade assim que você chamar.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Minha seleção -->
+<div class="overlay overlay--side" id="selectionDrawer" hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="selTitle">
+    <div class="drawer__head">
+      <h2 class="h3" id="selTitle">Minha seleção</h2>
+      <button class="icon-btn" data-close aria-label="Fechar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="drawer__list" id="selList"></div>
+    <div class="drawer__foot" id="selFoot"></div>
+  </aside>
+</div>
+
+<!-- Guia de tamanhos -->
+<div class="overlay" id="guideModal" hidden>
+  <div class="modal modal--small" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+    <button class="icon-btn modal__close" data-close aria-label="Fechar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="guide">
+      <h2 class="h2" id="guideTitle">Guia de tamanhos</h2>
+      <p class="muted">Referência aproximada. Como cada peça tem sua modelagem, conferimos as medidas com você antes de fechar o pedido.</p>
+      <table class="guide__table">
+        <thead><tr><th scope="col">Letra</th><th scope="col">Numeração</th></tr></thead>
+        <tbody id="guideBody"></tbody>
+      </table>
+      <a class="btn btn--line btn--block" data-wa="medidas" href="#" target="_blank" rel="noopener">Pedir as medidas de uma peça</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/catalogo.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
